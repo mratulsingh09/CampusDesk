@@ -187,3 +187,9 @@ Runs on `http://localhost:5173`.
 | Admin | `admin@campusdesk.edu` | `password123` |
 | Staff | `staff@campusdesk.edu` | `password123` |
 | Student | `student@campusdesk.edu` | `password123` |
+
+---
+
+## Contributors
+- [@mratulsingh09](https://github.com/mratulsingh09)
+- [@Zephyr4772](https://github.com/Zephyr4772)
